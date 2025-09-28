@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>טבלת ציונים תלמידים</title>
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+<body>
+    <h1>טבלת ציונים תלמידים</h1>
+    
+    <div class="container">
+        <table id="gradesTable">
+            <thead>
+                <tr>
+                    <th>שם התלמיד</th>
+                    <th>מבחן 1</th>
+                    <th>מבחן 2</th>
+                    <th>מבחן 3</th>
+                    <th>מבחן 4</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody">
+            
+            </tbody>
+        </table>
+        
+        <div class="button-container">
+            <button id="calculateAverageBtn">חשב ממוצעים</button>
+        </div>
+        
+        <div id="averageResult" class="average-result hidden">
+
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
